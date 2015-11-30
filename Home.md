@@ -18,7 +18,10 @@
 * wikipedia `@wiki <search query>`
 
 ## Configuration
-nairobibot currently reads authentication tokens and other such values from environment variables but soon enough it should read from a config.yml file.
+nairobi-bot reads configs from the config.yaml file or from environment variables. Whichever one suits you best.
+Currently the configs it takes are:
+* wolframAlpha
+* lastFm
 
 ## Feature requests
 Please report them as issues explaining what you would like in the best way possible.
