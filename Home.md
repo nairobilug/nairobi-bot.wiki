@@ -1,0 +1,30 @@
+## Usage
+* seen `@seen <nick>`
+* reputation
+  - Check reputation `@rep <nick>`
+  - Add reputation `@addRep <nick>`
+  - Subtract reputation `@subRep <nick>`
+* last fm
+  *Setting a new username for your nick replaces the older one.*
+  - `@np set <username>` to associate a last.fm username with your nick.
+  - `@np <last.fm username>` If you don't want to set your last fm username.
+  - `@np` If your IRC nick is your last.fm username or if you have set your last.fm username.
+* define `@define <word/phrase>`
+* echo `@echo <sentence you want to echo>`
+* wolfram alpha `@wa <search query>`
+
+###### Maybe later if need be
+* google/duckduckgo `@search <search query>`
+* wikipedia `@wiki <search query>`
+
+## Configuration
+nairobibot currently reads authentication tokens and other such values from environment variables but soon enough it should read from a config.yml file.
+
+## Feature requests
+Please report them as issues explaining what you would like in the best way possible.
+
+## Versioning
+A later version of this bot will most often be found [at my fork](https://github.com/urbanslug/nairobi-bot) or in the [development branch](https://github.com/nairobilug/nairobi-bot/tree/development).
+
+## As a Haskell library.
+I will release this on [Hackage](hackage.haskell.org) after making it more configurable for end users.
