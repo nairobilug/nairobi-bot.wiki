@@ -18,16 +18,20 @@
 * wikipedia `@wiki <search query>`
 
 ## Configuration
-nairobi-bot reads configs from the config.yaml file or from environment variables. Whichever one suits you best.
+nairobi-bot reads configs from the [config.yaml](https://github.com/nairobilug/nairobi-bot/blob/master/config.yaml) file.
 Currently the configs it takes are:
-* wolframAlpha
-* lastFm
+* name *The name of the bot.*
+* channels *The list of channels we want it to join.*
+* wolframAlpha *wolfram alpha API key.*
+* lastFm *last.fm API key.*
+
+If you would like to set configs in environment variables report it in the issues or better yet write the code and make a pull request.
 
 ## Feature requests
 Please report them as issues explaining what you would like in the best way possible.
 
 ## Versioning
-A later version of this bot will most often be found [at my fork](https://github.com/urbanslug/nairobi-bot) or in the [development branch](https://github.com/nairobilug/nairobi-bot/tree/development).
+A later version of this bot will most often be found [on my fork](https://github.com/urbanslug/nairobi-bot) or in the [development branch](https://github.com/nairobilug/nairobi-bot/tree/development).
 
 ## As a Haskell library.
 I will release this on [Hackage](hackage.haskell.org) after making it more configurable for end users.
